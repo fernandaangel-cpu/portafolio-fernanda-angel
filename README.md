@@ -167,19 +167,20 @@ GitHub guarda el código y el historial de cambios. GitHub Pages publica los arc
 No hay backend, credenciales ni cuentas de usuario en este portafolio. Los proyectos que requieren cámara o micrófono solicitan esos permisos dentro de su propia experiencia, no desde la landing.
 
 ## 2. Reflexión personal del semestre
+Durante este semestre me interesó cómo lo digital, las máquinas y la automatización ponen en tensión nuestra idea de lo humano. Intentar que una máquina vea, escuche o responda al contacto también nos obliga a preguntarnos qué significa percibir y cuánto de una experiencia podemos comprender mediante su registro. Explorar sus capacidades y límites nos enfrenta, al mismo tiempo, a los nuestros.
 
-**Pendiente de escritura personal de Fernanda Angel. La pauta indica expresamente que esta reflexión debe escribirse sin IA.**
+Merleau-Ponty nos permite pensar la percepción desde el cuerpo; Kosuth, las diferencias entre algo y sus representaciones; Blanchot, el deseo de alcanzar aquello que puede perderse en ese intento. Estas preguntas atraviesan mis proyectos: registrar un gesto, traducir la escritura en sonido o deformar una palabra mediante la insistencia son formas de examinar nuestra relación con lo que buscamos comprender. 
 
-<!-- Sustituye esta indicación por tu reflexión. Usa tus palabras; no copies respuestas generadas. Puedes consultar las preguntas de docs/REFLEXION_PERSONAL.md como orientación, pero aquí deben quedar tus experiencias reales. -->
+En Agotar el archivo, la tecnología permite aproximaciones nuevas a las cartas, pero también hace visibles las decisiones que organizan esa aproximación. Elegir qué medir y cómo traducirlo implica construir una interpretación. Me interesa seguir insistiendo en ese límite: cuánto podemos conocer de una persona, una huella o un recuerdo, y qué ocurre cuando nuestro deseo de comprender comienza a transformar aquello que intentamos conocer.
+
+
 
 ## Créditos y uso de IA
 
 - Proyectos, selección y dirección del portafolio: Fernanda Angel.
 - Código, adaptación técnica, optimización y redacción descriptiva preparados con asistencia de ChatGPT/Codex. Revisión y decisiones finales: Fernanda Angel.
-- La reflexión personal del semestre no fue redactada por IA y aún debe incorporarse.
 - Componente de la landing: TextScramble, Motion Primitives, ibelick, MIT, adaptado a JavaScript sin framework.
 - Tipografías: Archivo Black y Montserrat, Google Fonts, SIL OFL 1.1.
 - Imágenes: portafolio y archivos aportados; créditos de fotógrafos y colaboradores por completar con los datos reales de producción. No se declara una licencia libre de esas fotografías.
 - Audio de T06: banco de síntesis original, declarado CC0 1.0 en su repositorio.
 
-Detalle de fuentes, licencias y procedencia en [CREDITOS.md](CREDITOS.md). Revisión técnica y pendientes de entrega en [docs/ENTREGA.md](docs/ENTREGA.md).
